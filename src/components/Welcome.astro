@@ -1,10 +1,20 @@
 ---
 const builtAt = new Date();
 const formatted = builtAt.toLocaleString("en-GB", {
-  dateStyle: "medium",
-  timeStyle: "short",
+  day: "numeric",
+  month: "short",
+  year: "numeric",
+  hour: "2-digit",
+  minute: "2-digit",
   timeZone: "Europe/London",
+  timeZoneName: "short",
 });
 ---
 
-<p>meow!<br>last built @ <time datetime={builtAt.toISOString()}>{formatted}</time></p>
+<div class="flex">
+	<img class="smallimg" src="/cake.jxl"><h1 style="text-decoration: underline;">Fisq.org <3</h1>
+</div>
+
+
+<p>meow!<br>last built @ <time datetime={builtAt.toISOString()}>{formatted}</time><br><b>Disclaimer:</b> This website is <em>highly under-construction!</em></p>
+<p>"<em>It's not perfect; but it's mine.</em>"<br><a href="https://github.com/owobsd/fisq.org">Sourcecode</a></p>

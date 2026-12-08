@@ -11,11 +11,58 @@
 	</body>
 </html>
 
-<style>
+<style is:global>
+	@font-face {
+		font-family: lexend;
+		src: url(/Lexend.ttf);
+	}
+
 	html,
 	body {
-		margin: 0;
-		width: 100%;
+		margin: auto;
+		width: 90%;
 		height: 100%;
+		padding: 25px;
+		background-color: #000000;
+		color: #ffffff;
+		font-family: lexend;
+	}
+	a, b, h2, h3 {
+		color: plum;
+	}
+	h1, em {
+		color: lightsalmon;
+	}
+
+	.contents {
+		display: flex;
+		gap: 100px;
+	}
+
+	.sidebar {
+		flex: 0 0 180px;
+	}
+
+	main {
+		flex: 1;
+	}
+
+	.flex {
+		display: flex;
+		align-items: center;
+		gap: 20px;
+	}
+
+	img {
+		border: 1px solid white;
+		padding: 4px;
+		transition: transform .2s ease-in-out;
+	}
+	img:hover {
+		transform: rotate(2deg) scale(1.03);
+	}
+	.smallimg {
+		width: 100px;
+		height: auto;
 	}
 </style>
