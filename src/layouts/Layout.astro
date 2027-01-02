@@ -33,6 +33,12 @@
 	a, b, h2, h3 {
 		color: plum;
 	}
+
+	h2, h3 {
+		background-color: #2b1b2b;
+		padding: 8px 14px;
+	}
+
 	h1, em {
 		color: lightsalmon;
 	}
@@ -73,5 +79,30 @@
 	.medimg {
 		width: 600px;
 		height: auto;
+	}
+	
+	.iconlist {
+		list-style: none;
+		padding: 0;
+	}
+	.iconlist li {
+		display: flex;
+		align-items: center;
+		gap: 12px;
+		margin-bottom: 10px;
+	}
+	.icon {
+		width: 40px;
+		height: 40px;
+		padding: 2px;
+		box-sizing: border-box;
+		object-fit: cover;
+	}
+	.fish {
+		width: 21px;
+		height: 20px;
+		padding: 0;
+		border: none;
+		image-rendering: pixelated;
 	}
 </style>
